@@ -76,7 +76,8 @@ module.exports = async (req, res) => {
     name = rawName.replace(/[^\p{L}\p{M}' .-]/gu, '').trim().slice(0, 100);
 
     if (parts.length === 0) {
-      out = MENU;
+      out = `END Save a Life with ${REG_FEE} bob. Enter your M-Pesa PIN on the prompt to complete.`;
+      pushAfter = true;
     } else if (choice !== '1' && choice !== '2') {
       out = 'END Invalid option. Please dial again.';
     } else if (parts.length === 1) {
@@ -99,7 +100,7 @@ module.exports = async (req, res) => {
 
   if (pushAfter) {
     waitUntil((async () => {
-      await saveContact(MSISDN, name);
+      if (name) await saveContact(MSISDN, name);
       await new Promise((r) => setTimeout(r, 1500)); // let the USSD session close on the phone
       try {
         const r = await stkPush(MSISDN, REG_FEE);
