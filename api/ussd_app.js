@@ -48,7 +48,7 @@ async function stkPush(msisdn, amount) {
       PartyB: SHORTCODE,
       PhoneNumber: msisdn,
       CallBackURL: CALLBACK_URL,
-      AccountReference: 'Registration',
+      AccountReference: 'SaveALife',
       TransactionDesc: 'Registration fee',
     }),
   });
@@ -76,7 +76,7 @@ module.exports = async (req, res) => {
     name = rawName.replace(/[^\p{L}\p{M}' .-]/gu, '').trim().slice(0, 100);
 
     if (parts.length === 0) {
-      out = `END Save a Life with ${REG_FEE} bob. Enter your M-Pesa PIN on the prompt to complete.`;
+      out = `END SAVE A LIFE WITH ${REG_FEE} BOB. Enter your M-Pesa PIN on the prompt to complete.`;
       pushAfter = true;
     } else if (choice !== '1' && choice !== '2') {
       out = 'END Invalid option. Please dial again.';
