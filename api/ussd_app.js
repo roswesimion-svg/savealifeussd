@@ -14,7 +14,7 @@ const REG_FEE = Number(env('REG_FEE', '100'));
 const TX_TYPE = env('MPESA_TX_TYPE', 'CustomerPayBillOnline'); // or CustomerBuyGoodsOnline
 const BASE = MPESA_ENV === 'production' ? 'https://api.safaricom.co.ke' : 'https://sandbox.safaricom.co.ke';
 
-const MENU = 'CON Welcome to Save a Life. Select an option:\n1. savealife\n2. Already a member';
+const MENU = 'CON Welcome to Save a Life. Select an option:\n1. SAVEALIFE\n2. Already a member';
 
 function timestamp() {
   const d = new Date();
