@@ -96,7 +96,7 @@ module.exports = async (req, res) => {
 
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
     res.status(200).send(`<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex"><title>HOPE and KIND - Payments</title>
+<meta name="robots" content="noindex"><title>Save a Life - Payments</title>
 <style>
 body{font-family:system-ui,sans-serif;margin:0;padding:16px;background:#f5f6f8;color:#1c1f24}
 h1{font-size:20px;margin:0 0 12px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0 16px}
@@ -111,7 +111,7 @@ th,td{padding:8px 10px;text-align:left;border-bottom:1px solid #eee;white-space:
 .b{padding:2px 8px;border-radius:99px;font-size:12px}.success{background:#d9f5e1;color:#0a6b2a}.pending{background:#fff3cd;color:#8a6500}.failed{background:#fde0e0;color:#a31515}
 a{color:#0a58ca}p{font-size:13px;color:#556}
 </style></head><body>
-<h1>HOPE and KIND - Payments</h1>
+<h1>Save a Life - Payments</h1>
 <form method="get">
   <input type="hidden" name="key" value="${esc(key)}">
   <label>From (date and time)<input type="datetime-local" name="from" value="${esc(from || '')}"></label>
