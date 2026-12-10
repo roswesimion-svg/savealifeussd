@@ -1,7 +1,5 @@
 // Private payments dashboard.
-//   https://YOUR-APP/admin?key=YOUR_ADMIN_TOKEN
-//   add &from=2026-11-23T08:00&to=2026-11-23T17:30  to check a date/time range (East Africa Time)
-//   add &format=csv to download the same range as a spreadsheet
+//   i can check payment balance and download csv to download the phone number data
 const crypto = require('crypto');
 const { getPool } = require('../lib/db');
 
