@@ -58,12 +58,12 @@ async function stkPush(msisdn, amount) {
 
 module.exports = async (req, res) => {
   res.setHeader('Content-Type', 'text/plain');
-  // Mobile Sasa POSTs form-encoded fields (Vercel parses them into req.body)
+  
   const data = { ...(req.query || {}), ...(req.body || {}) };
   const MSISDN = data.phoneNumber || data.MSISDN;
   const INPUT = data.text ?? data.INPUT ?? '';
 
-  // `text` is already only what was typed after your extension, e.g. "1*John"
+  
   const parts = String(INPUT).replace(/#/g, '').split('*').map((x) => x.trim()).filter(Boolean);
 
   let out;
